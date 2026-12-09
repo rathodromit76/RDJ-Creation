@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In - RDJ-Creation</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="card">
+    <div class="mini-header">
+      <img src="logo.jpg" alt="RDJ-Creation" class="mini-logo" onerror="this.style.display='none'">
+      <h2>Customer Log In</h2>
+      <p class="subtitle">No password needed — enter your Name & Mobile</p>
+    </div>
+    
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="loginName">Full Name</label>
+        <input type="text" id="loginName" placeholder="Enter your registered name" required>
+      </div>
+
+      <div class="input-group">
+        <label for="loginMobile">Mobile Number</label>
+        <input type="tel" id="loginMobile" placeholder="Enter your 10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+      </div>
+
+      <small id="loginError" class="error-text"></small>
+
+      <button type="submit" class="btn btn-gold">Log In</button>
+      <p class="switch-link">New to RDJ-Creation? <a href="register.html">Register Here</a></p>
+      <p class="switch-link"><a href="index.html">← Back to Clothing Store</a></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

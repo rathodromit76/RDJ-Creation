@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You - RDJ-Creation</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="card" style="text-align: center;">
+    <img src="logo.jpg" alt="RDJ-Creation" class="brand-logo" onerror="this.style.display='none'">
+    <h1 class="company-name">Thank You for Visiting!</h1>
+    <p class="subtitle" style="margin-bottom: 18px;">RDJ-CREATION</p>
+
+    <p class="welcome-desc">
+      You have been logged out safely. Visit again anytime to explore our latest fashion arrivals!
+    </p>
+
+    <a href="index.html" class="btn btn-gold">Back to Clothing Store</a>
+    <a href="login.html" class="btn btn-outline">Log In Again</a>
+  </div>
+
+  <script>
+    sessionStorage.removeItem("rdjLoggedIn");
+  </script>
+</body>
+</html>

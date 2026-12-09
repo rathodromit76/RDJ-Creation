@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RDJ-Creation - Trendy Men's, Women's & Ethnic Fashion Store. Explore our latest collection online.">
+  <title>RDJ-Creation | Fashion & Clothing Store</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="store-body">
+
+  <!-- Sticky Mobile App Header -->
+  <header class="mobile-header">
+    <div class="header-brand">
+      <img src="logo.jpg" alt="RDJ-Creation" class="header-logo" onerror="this.style.display='none'">
+      <span class="header-title">RDJ-CREATION</span>
+    </div>
+    <div class="header-actions">
+      <a href="login.html" class="header-btn-outline">Log In</a>
+      <a href="register.html" class="header-btn-gold">Register</a>
+    </div>
+  </header>
+
+  <!-- Large Centered Logo Hero Banner -->
+  <section class="hero-section">
+    <img src="logo.jpg" alt="RDJ-Creation" class="hero-big-logo" onerror="this.style.display='none'">
+  </section>
+
+  <!-- Scrolling Hindi Offer Ticker -->
+  <!-- Scrolling Hindi Offer Ticker -->
+  <div class="offer-ticker-bar">
+    <div class="offer-ticker-text">
+      🔊 आज के लिए धमाकेदार ऑफर !! ⏳ अभी ओर्डर करे ⏳ RDJ Creation 🔥
+    </div>
+  </div>
+
+  <!-- Category Filter Pills -->
+  <section id="catalog" class="catalog-section">
+    <div class="category-bar">
+      <button class="cat-pill active" onclick="filterProducts('all', this)">All</button>
+      <button class="cat-pill" onclick="filterProducts('men', this)">Men</button>
+      <button class="cat-pill" onclick="filterProducts('women', this)">Women</button>
+      <button class="cat-pill" onclick="filterProducts('ethnic', this)">Ethnic</button>
+      <button class="cat-pill" onclick="filterProducts('new', this)">New Arrivals</button>
+    </div>
+
+    <!-- 2-Column Mobile Product Grid -->
+    <div class="product-grid" id="productGrid">
+
+      <!-- Product 1 -->
+      <div class="product-card" data-category="men new">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #1e293b, #334155);">
+          <span class="badge-new">NEW</span>
+          <span class="cloth-emoji">👔</span>
+        </div>
+        <div class="product-info">
+          <h3>Classic Linen Casual Shirt</h3>
+          <p class="price">₹1,199</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="S">Size: S</option>
+              <option value="M" selected>Size: M</option>
+              <option value="L">Size: L</option>
+              <option value="XL">Size: XL</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Classic Linen Casual Shirt', '₹1,199')">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card" data-category="women new">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #4c1d95, #6d28d9);">
+          <span class="badge-new">TRENDING</span>
+          <span class="cloth-emoji">👗</span>
+        </div>
+        <div class="product-info">
+          <h3>Floral Georgette Midi Dress</h3>
+          <p class="price">₹1,499</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="XS">Size: XS</option>
+              <option value="S">Size: S</option>
+              <option value="M" selected>Size: M</option>
+              <option value="L">Size: L</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Floral Georgette Midi Dress', '₹1,499')">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" data-category="ethnic women">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #831843, #be185d);">
+          <span class="badge-new">FESTIVE</span>
+          <span class="cloth-emoji">👘</span>
+        </div>
+        <div class="product-info">
+          <h3>Embroidered Silk Kurti Set</h3>
+          <p class="price">₹1,899</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="S">Size: S</option>
+              <option value="M" selected>Size: M</option>
+              <option value="L">Size: L</option>
+              <option value="XL">Size: XL</option>
+              <option value="XXL">Size: XXL</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Embroidered Silk Kurti Set', '₹1,899')">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" data-category="ethnic men">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #78350f, #b45309);">
+          <span class="cloth-emoji">🧥</span>
+        </div>
+        <div class="product-info">
+          <h3>Royal Festive Kurta Pajama</h3>
+          <p class="price">₹2,199</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="M" selected>Size: M</option>
+              <option value="L">Size: L</option>
+              <option value="XL">Size: XL</option>
+              <option value="XXL">Size: XXL</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Royal Festive Kurta Pajama', '₹2,199')">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card" data-category="men">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #0f172a, #1e3a8a);">
+          <span class="cloth-emoji">👖</span>
+        </div>
+        <div class="product-info">
+          <h3>Slim Fit Stretch Denim</h3>
+          <p class="price">₹1,349</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="30">Size: 30</option>
+              <option value="32" selected>Size: 32</option>
+              <option value="34">Size: 34</option>
+              <option value="36">Size: 36</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Slim Fit Stretch Denim', '₹1,349')">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card" data-category="women new">
+        <div class="product-img-box" style="background: linear-gradient(135deg, #064e3b, #047857);">
+          <span class="badge-new">NEW</span>
+          <span class="cloth-emoji">👚</span>
+        </div>
+        <div class="product-info">
+          <h3>Cotton Co-ord Lounge Set</h3>
+          <p class="price">₹1,299</p>
+          <div class="card-controls">
+            <select class="card-size" aria-label="Select Size">
+              <option value="S">Size: S</option>
+              <option value="M" selected>Size: M</option>
+              <option value="L">Size: L</option>
+              <option value="XL">Size: XL</option>
+            </select>
+            <div class="qty-box">
+              <button type="button" class="qty-btn" onclick="changeQty(this, -1)">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn" onclick="changeQty(this, 1)">+</button>
+            </div>
+          </div>
+          <button class="order-btn" onclick="placeCardOrder(this, 'Cotton Co-ord Lounge Set', '₹1,299')">Order Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Order Confirmation Pop-up -->
+  <div id="orderSuccessModal" class="modal">
+    <div class="modal-content">
+      <div class="checkmark">✔</div>
+      <h3>Order Placed Successfully!</h3>
+      <p id="orderSuccessDetails" style="margin: 10px 0 18px; font-size: 14px; color: #4b5563;"></p>
+      <button type="button" class="btn btn-gold" onclick="closeSuccessModal()">Done</button>
+    </div>
+  </div>
+
+  <!-- Store Footer -->
+  <footer class="store-footer">
+    <h3>RDJ-CREATION</h3>
+    <p>Quality Fashion & Apparel • Pan-India Delivery</p>
+    <div class="footer-links">
+      <a href="register.html">Create Account</a> •
+      <a href="login.html">Customer Login</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account - RDJ-Creation</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+
+  <!-- Mobile App Top Bar -->
+  <header class="mobile-header">
+    <div class="header-brand">
+      <img src="logo.jpg" alt="RDJ-Creation" class="header-logo" onerror="this.style.display='none'">
+      <span class="header-title">RDJ-CREATION</span>
+    </div>
+    <button id="menuToggleBtn" class="hamburger-btn" onclick="toggleMobileDrawer()">☰ Menu</button>
+  </header>
+
+  <!-- Mobile Slide-Down Navigation Drawer -->
+  <nav id="mobileDrawer" class="mobile-drawer">
+    <a href="index.html">🛍️ Browse Clothing Store</a>
+    <a href="javascript:void(0)" onclick="showDashSection('welcomeBox')">👤 My Profile & Address</a>
+
+    <!-- Orders Submenu -->
+    <div class="drawer-group">
+      <a href="javascript:void(0)" onclick="toggleOrderSubmenu()">📦 My Orders ▾</a>
+      <div id="orderSubmenu" class="drawer-submenu">
+        <a href="javascript:void(0)" onclick="showUnderProcess('Retail Orders')">• Retail Orders</a>
+        <a href="javascript:void(0)" onclick="showUnderProcess('Bulk / Wholesale Orders')">• Bulk / Wholesale</a>
+      </div>
+    </div>
+
+    <a href="javascript:void(0)" onclick="showDashSection('addFriendsBox')">👥 Refer Friends</a>
+    <a href="javascript:void(0)" onclick="logoutUser()" class="drawer-logout">🚪 Log Out</a>
+  </nav>
+
+  <!-- Main Dashboard Content -->
+  <main class="dash-main">
+
+    <!-- 1. Profile & Saved Address Card -->
+    <div id="welcomeBox" class="card">
+      <h2 id="dashUserGreeting">Welcome to RDJ-Creation!</h2>
+      <p class="subtitle" style="margin-bottom: 16px;">Your saved shopping & delivery profile</p>
+
+      <div class="profile-summary" id="profileDetailsBox">
+        <p><strong>Mobile:</strong> <span id="profMobile">-</span></p>
+        <p><strong>Preferred Size:</strong> <span id="profSize">-</span></p>
+        <p><strong>Delivery Address:</strong> <span id="profAddress">-</span></p>
+      </div>
+
+      <a href="index.html" class="btn btn-gold" style="margin-top: 16px;">Shop New Collection</a>
+      <button type="button" class="btn btn-outline" onclick="showDashSection('addFriendsBox')">Refer Friends</button>
+    </div>
+
+    <!-- 2. Under Process Section -->
+    <div id="underProcessBox" class="card status-card" style="display: none;">
+      <span id="sectionBadge" class="section-badge">Orders</span>
+      <img src="logo.jpg" alt="RDJ-Creation" class="large-status-logo" onerror="this.style.display='none'">
+      <h2 class="status-title">Online Order Tracking is Under Process!</h2>
+      <p class="status-msg">
+        Please try again after some days!<br><br>
+        <strong>You will be notified when ready, be happy!💫</strong>
+      </p>
+      <a href="index.html" class="btn btn-gold" style="margin-top: 20px;">Browse Collection</a>
+    </div>
+
+    <!-- 3. Refer Friends Section -->
+    <div id="addFriendsBox" class="card" style="display: none;">
+      <h2>Refer Friends</h2>
+      <p class="subtitle" style="margin-bottom: 16px;">Add as many friends as you wish to share RDJ-Creation updates</p>
+
+      <form id="friendsForm">
+        <div id="friendsInputsContainer">
+          <div class="friend-row">
+            <input type="text" class="friend-name" placeholder="Friend's Full Name" required>
+            <input type="tel" class="friend-mobile" placeholder="10-digit Mobile Number" pattern="[0-9]{10}" maxlength="10" required>
+          </div>
+        </div>
+
+        <button type="button" id="addMoreFriendBtn" class="btn btn-outline">+ Add Another Friend</button>
+        <button type="submit" class="btn btn-gold">Save Friends</button>
+      </form>
+
+      <p id="friendsSuccessMsg" class="success-text"></p>
+
+      <div id="savedFriendsSection" style="display:none; margin-top: 18px;">
+        <h3 class="saved-title">Referred Friends List</h3>
+        <ul id="savedFriendsList" class="friends-list"></ul>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

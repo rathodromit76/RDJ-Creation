@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - RDJ-Creation</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="card">
+    <div class="mini-header">
+      <img src="logo.jpg" alt="RDJ-Creation" class="mini-logo" onerror="this.style.display='none'">
+      <h2>Join RDJ-Creation</h2>
+      <p class="subtitle">Create your shopping profile for faster orders</p>
+    </div>
+    
+    <form id="registerForm">
+      <div class="input-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label for="mobile">Mobile Number</label>
+        <div class="otp-row">
+          <input type="tel" id="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+          <button type="button" id="sendOtpBtn" class="otp-send-btn">Send OTP</button>
+        </div>
+        <small id="otpSentBanner" class="otp-info-banner" style="display:none;"></small>
+      </div>
+
+      <!-- OTP Input Box -->
+      <div class="input-group">
+        <label for="otpInput">Enter 4-Digit OTP</label>
+        <input type="number" id="otpInput" placeholder="Enter OTP sent to mobile" required>
+        <small id="otpError" class="error-text"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="address">Full Delivery Address</label>
+        <textarea id="address" rows="2" placeholder="House/Flat No., Building, Street, Area" required></textarea>
+      </div>
+
+      <div class="two-col-inputs">
+        <div class="input-group">
+          <label for="city">City</label>
+          <input type="text" id="city" placeholder="e.g., Surat" required>
+        </div>
+
+        <div class="input-group">
+          <label for="pincode">Pin Code</label>
+          <input type="tel" id="pincode" placeholder="6-digit Pin" pattern="[0-9]{6}" maxlength="6" required>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="sizePref">Preferred Clothing Size</label>
+        <select id="sizePref" required>
+          <option value="">Select your usual size</option>
+          <option value="S">Small (S)</option>
+          <option value="M">Medium (M)</option>
+          <option value="L">Large (L)</option>
+          <option value="XL">Extra Large (XL)</option>
+          <option value="XXL">XXL</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-gold">Verify OTP & Register</button>
+      <p class="switch-link">Already registered? <a href="login.html">Log In with Mobile</a></p>
+      <p class="switch-link"><a href="index.html">← Back to Clothing Store</a></p>
+    </form>
+  </div>
+
+  <!-- Success Pop-up Modal -->
+  <div id="popupModal" class="modal">
+    <div class="modal-content">
+      <div class="checkmark">✔</div>
+      <h3>Registration Successful!</h3>
+      <p id="welcomeText">Welcome to RDJ-Creation!</p>
+      <button id="continueBtn" class="btn btn-gold">Go to My Dashboard</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
